@@ -1,0 +1,137 @@
+{
+ "atualizado_em": "2026-12-19T08:08:28+00:00",
+ "fontes": [
+  {
+   "nome": "PNCP",
+   "estado": "parcial",
+   "registros": 1369,
+   "mensagem": "51 de 65 consultas completas",
+   "ultima_execucao": "2026-12-19T08:07:26+00:00"
+  },
+  {
+   "nome": "TCE-SC (Farol · Oportunidades)",
+   "estado": "falhou",
+   "mensagem": "Page.wait_for_function: Timeout 60000ms exceeded.",
+   "registros": 0
+  },
+  {
+   "nome": "DOM/SC",
+   "estado": "nao_implementada",
+   "mensagem": "Sem coletor próprio. Boa parte do que sai no Diário Oficial dos Municípios já chega pelo Farol (veículo de publicação informado pelo município ao TCE-SC).",
+   "registros": 0
+  },
+  {
+   "nome": "Plataformas (BLL, Licitanet, Compras Públicas, Betha...)",
+   "estado": "nao_implementada",
+   "mensagem": "Coletor ainda não implementado. Parte do que elas publicam já chega via PNCP.",
+   "registros": 0
+  }
+ ],
+ "cobertura": {
+  "consultas": 65,
+  "consultas_completas": 51,
+  "registros_esperados": 1815,
+  "registros_coletados": 1742,
+  "percentual": 96.0,
+  "falhas": [
+   {
+    "consulta": "abertas · Leilão - Eletrônico",
+    "esperado": 0,
+    "coletado": 0,
+    "completo": false,
+    "erro": "esgotou 6 tentativas (HTTP 503)"
+   },
+   {
+    "consulta": "abertas · Diálogo Competitivo",
+    "esperado": 0,
+    "coletado": 0,
+    "completo": false,
+    "erro": "esgotou 6 tentativas (HTTP 503)"
+   },
+   {
+    "consulta": "abertas · Concurso",
+    "esperado": 0,
+    "coletado": 0,
+    "completo": false,
+    "erro": "esgotou 6 tentativas (HTTP 503)"
+   },
+   {
+    "consulta": "abertas · Concorrência - Eletrônica",
+    "esperado": 0,
+    "coletado": 0,
+    "completo": false,
+    "erro": "esgotou 6 tentativas (HTTP 503)"
+   },
+   {
+    "consulta": "abertas · Concorrência - Presencial",
+    "esperado": 0,
+    "coletado": 0,
+    "completo": false,
+    "erro": "esgotou 6 tentativas (HTTP 503)"
+   },
+   {
+    "consulta": "abertas · Pregão - Eletrônico",
+    "esperado": 0,
+    "coletado": 0,
+    "completo": false,
+    "erro": "esgotou 6 tentativas (HTTP 503)"
+   },
+   {
+    "consulta": "abertas · Pregão - Presencial",
+    "esperado": 0,
+    "coletado": 0,
+    "completo": false,
+    "erro": "esgotou 6 tentativas (HTTP 503)"
+   },
+   {
+    "consulta": "abertas · Dispensa",
+    "esperado": 0,
+    "coletado": 0,
+    "completo": false,
+    "erro": "esgotou 6 tentativas (HTTP 503)"
+   },
+   {
+    "consulta": "abertas · Inexigibilidade",
+    "esperado": 0,
+    "coletado": 0,
+    "completo": false,
+    "erro": "esgotou 6 tentativas (HTTP 503)"
+   },
+   {
+    "consulta": "18/12 · Concurso",
+    "esperado": 0,
+    "coletado": 0,
+    "completo": false,
+    "erro": "esgotou 6 tentativas (HTTP 429)"
+   },
+   {
+    "consulta": "18/12 · Inexigibilidade",
+    "esperado": 80,
+    "coletado": 50,
+    "completo": false,
+    "erro": "esgotou 6 tentativas (HTTP 429)"
+   },
+   {
+    "consulta": "17/12 · Pregão - Eletrônico",
+    "esperado": 93,
+    "coletado": 50,
+    "completo": false,
+    "erro": "esgotou 6 tentativas (HTTP 429)"
+   },
+   {
+    "consulta": "16/12 · Concorrência - Presencial",
+    "esperado": 0,
+    "coletado": 0,
+    "completo": false,
+    "erro": "esgotou 6 tentativas (HTTP 429)"
+   },
+   {
+    "consulta": "16/12 · Leilão - Presencial",
+    "esperado": 0,
+    "coletado": 0,
+    "completo": false,
+    "erro": "esgotou 6 tentativas (HTTP 429)"
+   }
+  ]
+ }
+}
