@@ -1,0 +1,53 @@
+{
+ "atualizado_em": "2026-12-26T18:56:49+00:00",
+ "fontes": [
+  {
+   "nome": "PNCP",
+   "estado": "parcial",
+   "registros": 1788,
+   "mensagem": "63 de 65 consultas completas",
+   "ultima_execucao": "2026-12-26T18:55:46+00:00"
+  },
+  {
+   "nome": "TCE-SC (Farol · Oportunidades)",
+   "estado": "falhou",
+   "mensagem": "Page.wait_for_function: Timeout 60000ms exceeded.",
+   "registros": 0
+  },
+  {
+   "nome": "DOM/SC",
+   "estado": "nao_implementada",
+   "mensagem": "Sem coletor próprio. Boa parte do que sai no Diário Oficial dos Municípios já chega pelo Farol (veículo de publicação informado pelo município ao TCE-SC).",
+   "registros": 0
+  },
+  {
+   "nome": "Plataformas (BLL, Licitanet, Compras Públicas, Betha...)",
+   "estado": "nao_implementada",
+   "mensagem": "Coletor ainda não implementado. Parte do que elas publicam já chega via PNCP.",
+   "registros": 0
+  }
+ ],
+ "cobertura": {
+  "consultas": 65,
+  "consultas_completas": 63,
+  "registros_esperados": 2128,
+  "registros_coletados": 2128,
+  "percentual": 100.0,
+  "falhas": [
+   {
+    "consulta": "24/12 · Concorrência - Eletrônica",
+    "esperado": 0,
+    "coletado": 0,
+    "completo": false,
+    "erro": "esgotou 6 tentativas (HTTP 429)"
+   },
+   {
+    "consulta": "23/12 · Concorrência - Presencial",
+    "esperado": 0,
+    "coletado": 0,
+    "completo": false,
+    "erro": "esgotou 6 tentativas (HTTP 429)"
+   }
+  ]
+ }
+}
